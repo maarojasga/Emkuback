@@ -1,0 +1,37 @@
+# requirements.txt (común para todos los servicios)
+
+# FastAPI y dependencias web
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Base de datos
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Autenticación y seguridad
+python-jose[cryptography]
+bcrypt
+passlib[bcrypt]
+python-decouple
+
+# HTTP client para comunicación entre servicios
+httpx
+
+# OpenAI
+openai
+
+# Procesamiento de documentos
+PyPDF2
+python-docx
+
+# Base de datos vectorial
+chromadb
+
+# Utilidades
+pydantic[email]
+python-dotenv
+
+
+PyJWT
